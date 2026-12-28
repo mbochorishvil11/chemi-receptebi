@@ -1,4 +1,4 @@
-# chemi receptebiiiii
+# chemi RECEPTEBI
 es aris saiti sadac chemi sakvareli sakvebis receptebi ikneba mocemuli
 
 ## shecdomis gasworeba
